@@ -37,7 +37,8 @@ const bandOf = id => (BANDS.find(b => b.ids.includes(id)) || BANDS[2]).key;
 
 /* a lesson line as the hub writes it: /sh/ = the SOUND (his recording), {sh} = the letter names */
 // (sounds first: the <b> tags added for letter names have slashes of their own)
-const lessonLine = t => esc(t).replace(/\/([^/\s][^/]*)\//g, '<span class="snd" title="Mr. Olivera\'s recording of the sound">🔊 /$1/</span>').replace(/\{([^}]+)\}/g, '<b>$1</b>');
+// /i~uh/ = the tile shows i, his recording says "uh" (stops 9b–9c)
+const lessonLine = t => esc(t).replace(/\/([a-z]+)~([a-z]+)\//g, '<span class="snd" title="Mr. Olivera\'s recording of the sound">🔊 /$1/ (says “$2”)</span>').replace(/\/([^/\s~][^/~]*)\//g, '<span class="snd" title="Mr. Olivera\'s recording of the sound">🔊 /$1/</span>').replace(/\{([^}]+)\}/g, '<b>$1</b>');
 const example = w => esc(w).replace(/&gt;/g, ' → ');
 
 /* ── the explanations behind the buttons on the first page ── */

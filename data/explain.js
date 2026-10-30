@@ -80,7 +80,7 @@ stops: {
   },
   '9a': {
     section: '9a. 2-syllable words',
-    reviews: 'Reading a two-part word one part (syllable) at a time, then putting it together: con + tent = content.',
+    reviews: 'Where to chop a two-part word into its parts (syllables) — by the consonants between the vowels, teams kept together — then reading one part at a time and saying the real word: mo + tor = motor.',
     standard: 'RF.1.3e and RF.2.3c — decode two-syllable words by breaking them into syllables.',
     level: 'Grade 1–2 skill.',
     why: 'Most new words a 4th grader meets have two or more syllables. Breaking a word into parts is the step from short words to grade-level text.',
@@ -88,7 +88,7 @@ stops: {
   },
   '9b': {
     section: '9b. 3-syllable words',
-    reviews: 'Three-part words, one part at a time: com + pu + ter.',
+    reviews: 'Three-part words: the order to try when one consonant sits between two vowels (the letter\'s name, then “uh,” then the short sound), and endings like -tion, -ic, -cal and -ate: an + i + mal = animal.',
     standard: 'RF.3.3c — decode multisyllable words.',
     level: 'Grade 3 skill.',
     why: 'Science and social studies words (habitat, energy, important) are three parts long. Reading them part by part keeps a child from guessing from the first letters.',
@@ -96,7 +96,7 @@ stops: {
   },
   '9c': {
     section: '9c. 4-syllable words',
-    reviews: 'Four-part words, slowly, one part at a time: in + fi + ni + ty.',
+    reviews: 'Four-part words: find a part you know first (pre, dis, tion, ment), then endings like -ity, -ular, -ary and -ior: ac + tiv + i + ty = activity.',
     standard: 'RF.4.3a — use letter-sound patterns and syllable patterns to read unfamiliar multisyllable words (the Grade 4 standard itself).',
     level: 'Grade 3–4 skill.',
     why: 'This is the Grade 4 decoding standard. Long words are where a reader who is fine on short words still loses meaning.',
@@ -104,7 +104,7 @@ stops: {
   },
   '10': {
     section: '10. Prefixes and Suffixes',
-    reviews: 'Word parts at the start and end, and what they mean: un-, re-, pre-, dis-, non-, -ful, -less, -ness, -est, -able.',
+    reviews: 'Word parts at the start and end, and what they mean: un-, re-, pre-, dis-, non-, in-, con-, -ful, -less, -ness, -est, -able, -ment, -ous, -ary. Each word gets one chop, right after the prefix or right before the suffix.',
     standard: 'RF.2.3d, RF.3.3a and RF.4.3a — read words with prefixes and suffixes, and know what the common ones mean.',
     level: 'Grade 2–4 skill.',
     why: 'Word parts let a child read AND understand a new word: unhelpful = not + help + full of. It is the bridge from decoding to vocabulary.',
