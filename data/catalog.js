@@ -21,7 +21,7 @@ window.BTQ_CATALOG = {
   },
   "words": {
    "test": 176,
-   "practice": 479,
+   "practice": 477,
    "same": 0
   },
   "comp": {
@@ -493,7 +493,7 @@ window.BTQ_CATALOG = {
    "words": {
     "letters": 0,
     "real": 21,
-    "made": 32,
+    "made": 31,
     "sentences": 8
    },
    "sampleReal": [
@@ -692,7 +692,7 @@ window.BTQ_CATALOG = {
    "words": {
     "letters": 0,
     "real": 16,
-    "made": 32,
+    "made": 31,
     "sentences": 5
    },
    "sampleReal": [
